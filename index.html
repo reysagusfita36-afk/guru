@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ucapan Hari Guru - SMKN 1 KOTO XI TARUSAN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+        }
+
+        :root {
+            --primary: #1a237e;
+            --secondary: #ff6f00;
+            --accent: #ffd54f;
+            --light: #f5f5f5;
+            --dark: #0d1440;
+            --rpl: #2196f3;
+            --mm: #9c27b0;
+            --otkp: #4caf50;
+            --bdp: #ff9800;
+            --perhotelan: #f44336;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            color: var(--light);
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            position: relative;
+        }
+
+        .school-badge {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--primary);
+            box-shadow: 0 0 30px rgba(255, 213, 79, 0.5);
+            animation: pulse 3s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 1.5s ease;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            opacity: 0.9;
+            animation: fadeInUp 1.5s ease;
+        }
+
+        .school-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 30px;
+            animation: fadeInUp 1.5s ease;
+            text-shadow: 0 0 10px rgba(255, 213, 79, 0.5);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Opening Message */
+        .opening-message {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px auto;
+            max-width: 800px;
+            text-align: center;
+            border: 2px solid var(--accent);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .opening-message p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .signature {
+            font-style: italic;
+            color: var(--accent);
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        /* Jurusan Sections */
+        .jurusan-section {
+            margin: 60px 0;
+        }
+
+        .jurusan-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .jurusan-header h2 {
+            color: var(--accent);
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .jurusan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .jurusan-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .jurusan-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+        }
+
+        .jurusan-card.rpl::before {
+            background: var(--rpl);
+        }
+
+        .jurusan-card.mm::before {
+            background: var(--mm);
+        }
+
+        .jurusan-card.otkp::before {
+            background: var(--otkp);
+        }
+
+        .jurusan-card.bdp::before {
+            background: var(--bdp);
+        }
+
+        .jurusan-card.perhotelan::before {
+            background: var(--perhotelan);
+        }
+
+        .jurusan-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .jurusan-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .rpl .jurusan-icon {
+            background: var(--rpl);
+        }
+
+        .mm .jurusan-icon {
+            background: var(--mm);
+        }
+
+        .otkp .jurusan-icon {
+            background: var(--otkp);
+        }
+
+        .bdp .jurusan-icon {
+            background: var(--bdp);
+        }
+
+        .perhotelan .jurusan-icon {
+            background: var(--perhotelan);
+        }
+
+        .jurusan-card h3 {
+            color: var(--accent);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+
+        .jurusan-card p {
+            color: var(--light);
+            line-height: 1.6;
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        /* Quotes Section */
+        .quotes-section {
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .quote-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            border: 2px solid var(--accent);
+        }
+
+        .quote {
+            font-size: 1.6rem;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            position: relative;
+            padding: 0 40px;
+        }
+
+        .quote::before,
+        .quote::after {
+            content: '"';
+            font-size: 3rem;
+            color: var(--accent);
+            position: absolute;
+            opacity: 0.7;
+        }
+
+        .quote::before {
+            top: -10px;
+            left: 0;
+        }
+
+        .quote::after {
+            bottom: -30px;
+            right: 0;
+        }
+
+        .author {
+            font-size: 1.1rem;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        /* Message from Students */
+        .student-message {
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .message-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            border: 2px solid var(--accent);
+        }
+
+        .message-box h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .message-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .student-signature {
+            text-align: right;
+            font-style: italic;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        /* Interactive Section */
+        .interactive-section {
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .gift-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            margin: 0 auto;
+            border: 2px solid var(--accent);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gift-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 213, 79, 0.3);
+        }
+
+        .gift-icon {
+            font-size: 4rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .gift-box h3 {
+            color: var(--accent);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .gift-box p {
+            color: var(--light);
+            margin-bottom: 20px;
+        }
+
+        /* Music Controls */
+        .music-controls {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .music-btn {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.3rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .music-btn:hover {
+            transform: scale(1.2);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .volume-slider {
+            width: 100px;
+            height: 5px;
+            -webkit-appearance: none;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .volume-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--accent);
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px 20px 0 0;
+        }
+
+        .heart {
+            color: #ff4d4d;
+            animation: heartbeat 1.5s ease infinite;
+            display: inline-block;
+        }
+
+        @keyframes heartbeat {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.3);
+            }
+        }
+
+        .floating-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .floating-element {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: floatRandom 15s ease-in-out infinite;
+        }
+
+        @keyframes floatRandom {
+
+            0%,
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            25% {
+                transform: translate(100px, -50px) rotate(90deg);
+            }
+
+            50% {
+                transform: translate(-50px, -100px) rotate(180deg);
+            }
+
+            75% {
+                transform: translate(50px, 50px) rotate(270deg);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .school-name {
+                font-size: 1.4rem;
+            }
+
+            .quote {
+                font-size: 1.3rem;
+            }
+
+            .jurusan-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .opening-message,
+            .message-box,
+            .quote-container {
+                padding: 25px;
+            }
+        }
+            /* === GALERI GURU YANG DIPERINDAH === */
+            .galeri-bersama-section {
+                padding: 80px 20px;
+                background: linear-gradient(135deg, #ffb300, #ff6f00);
+                border-top: 3px solid var(--accent);
+                border-bottom: 3px solid var(--accent);
+                text-align: center;
+                position: relative;
+                overflow: hidden;
+            }
+
+            /* Efek cahaya lembut bergerak */
+            .galeri-bersama-section::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: -50%;
+                width: 200%;
+                height: 100%;
+                background: radial-gradient(circle at center, rgba(255, 255, 255, 0.15), transparent 60%);
+                animation: lightMove 10s infinite linear;
+            }
+
+            @keyframes lightMove {
+                0% {
+                    transform: translateX(0);
+                }
+
+                100% {
+                    transform: translateX(50%);
+                }
+            }
+
+            .galeri-bersama-header h2 {
+                color: #fff;
+                font-size: 2.5rem;
+                margin-bottom: 10px;
+                text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+                font-weight: 700;
+                letter-spacing: 1px;
+            }
+
+            .galeri-bersama-header p {
+                color: #fff8e1;
+                margin-bottom: 50px;
+                font-size: 1.1rem;
+                opacity: 0.9;
+            }
+
+            .galeri-bersama-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 25px;
+                padding: 0 20px;
+            }
+
+            .galeri-item {
+                position: relative;
+                border-radius: 15px;
+                overflow: hidden;
+                border: 2px solid rgba(255, 255, 255, 0.3);
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+                transition: all 0.4s ease;
+                transform: scale(1);
+                background: rgba(255, 255, 255, 0.05);
+            }
+
+            .galeri-item:hover {
+                transform: scale(1.05);
+                box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+                border-color: var(--accent);
+            }
+
+            .galeri-item img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                transition: all 0.5s ease;
+                filter: brightness(0.9);
+            }
+
+            .galeri-item:hover img {
+                filter: brightness(1.1);
+                transform: scale(1.1);
+            }
+
+            /* Efek keterangan saat hover */
+            .galeri-item::after {
+                content: "Kebersamaan yang Tak Terlupakan";
+                position: absolute;
+                bottom: -50px;
+                left: 0;
+                width: 100%;
+                padding: 12px;
+                background: rgba(0, 0, 0, 0.6);
+                color: #fff;
+                font-size: 1rem;
+                opacity: 0;
+                transition: all 0.4s ease;
+            }
+
+            .galeri-item:hover::after {
+                bottom: 0;
+                opacity: 1;
+            }
+    </style>
+</head>
+
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+
+    <div class="container">
+        <header>
+            <div class="school-badge">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h1>SELAMAT HARI GURU NASIONAL BAPAK/IBUK</h1>
+            <p class="subtitle">Ucapan Terima Kasih dari Seluruh Siswa</p>
+            <div class="school-name">SMKN 1 KOTO XI TARUSAN</div>
+        </header>
+
+        <section class="opening-message">
+            <p>Dengan penuh rasa hormat dan terima kasih yang mendalam, kami seluruh siswa SMKN 1 KOTO XI TARUSAN ingin
+                menyampaikan penghargaan setinggi-tingginya kepada semua Bapak/Ibu Guru.</p>
+            <p>Atas segala dedikasi, kesabaran, dan kasih sayang yang telah diberikan dalam membimbing kami menuju masa
+                depan yang lebih baik.</p>
+            <p class="signature">- Dari Hati Kami, Seluruh Siswa SMKN 1 KOTO XI TARUSAN -</p>
+        </section>
+
+        <section class="galeri-bersama-section">
+            <div class="galeri-bersama-header">
+                <h2>Galeri Kebersamaan Guru</h2>
+                <p>Momen indah dan penuh makna bersama Bapak/Ibu Guru SMKN 1 Koto XI Tarusan</p>
+            </div>
+
+            <div class="galeri-bersama-grid">
+                <div class="galeri-item">
+                    <img src="1.jpeg" alt="Kegiatan Guru 1">
+                </div>
+                <div class="galeri-item">
+                    <img src="2.jpg" alt="Kegiatan Guru 2">
+                </div>
+                <div class="galeri-item">
+                    <img src="3.jpg" alt="Kegiatan Guru 3">
+                </div>
+                <div class="galeri-item">
+                    <img src="4.jpg" alt="Kegiatan Guru 4">
+                </div>
+                <div class="galeri-item">
+                    <img src="5.jpg" alt="Kegiatan Guru 5">
+                </div>
+                <div class="galeri-item">
+                    <img src="galeri6.jpg" alt="Kegiatan Guru 6">
+                </div>
+            </div>
+        </section>
+
+        <section class="quotes-section">
+            <div class="quote-container">
+                <p class="quote">Guru yang baik itu seperti lilin - menghabiskan dirinya sendiri untuk menerangi jalan
+                    bagi orang lain.</p>
+                <p class="author">- Mustafa Kemal Atatürk -</p>
+            </div>
+        </section>
+
+        <section class="student-message">
+            <div class="message-box">
+                <h3>Pesan Spesial dari Kami</h3>
+                <div class="message-content">
+                    <p>Bapak/Ibu Guru yang kami hormati,</p>
+                    <p>Kami sadar, tidak mudah membimbing kami dengan berbagai karakter dan latar belakang. Namun
+                        Bapak/Ibu selalu sabar, selalu ada ketika kami membutuhkan, dan tak pernah lelah memberikan yang
+                        terbaik.</p>
+                    <p>Setiap pelajaran, setiap nasihat, setiap teguran yang Bapak/Ibu berikan, semuanya adalah bentuk
+                        kasih sayang yang tulus. Kami mungkin sering membuat kesalahan, tapi Bapak/Ibu tak pernah
+                        berhenti mempercayai kami.</p>
+                    <p>Ilmu yang Bapak/Ibu berikan bukan hanya untuk ujian atau nilai, tetapi untuk kehidupan kami
+                        kelak. Terima kasih telah menjadikan kami pribadi yang lebih baik, lebih berkarakter, dan siap
+                        menghadapi dunia.</p>
+                </div>
+                <p class="student-signature">Dengan penuh cinta,<br>Seluruh Siswa SMKN 1 KOTO XI TARUSAN</p>
+            </div>
+        </section>
+
+        <section class="interactive-section">
+            <div class="gift-box" onclick="openGift()">
+                <div class="gift-icon">
+                    <i class="fas fa-gift"></i>
+                </div>
+                <h3>Klik untuk Membuka Hadiah Spesial</h3>
+                <p>Sebuah kejutan kecil dari kami untuk Bapak/Ibu Guru</p>
+            </div>
+        </section>
+
+        <footer>
+            <p style="font-size: 1.2rem; margin-bottom: 15px; color: var(--accent);">
+                Terima Kasih Tak Terhingga
+            </p>
+            <p style="margin-bottom: 10px;">
+                Untuk Semua Bapak/Ibu Guru SMKN 1 KOTO XI TARUSAN
+            </p>
+            <p>
+                Dari Seluruh Siswa - Dibuat dengan <span class="heart">❤</span> untuk Hari Guru 2023
+            </p>
+        </footer>
+    </div>
+
+    <div class="music-controls">
+        <button class="music-btn" id="playBtn"><i class="fas fa-play"></i></button>
+        <button class="music-btn" id="pauseBtn"><i class="fas fa-pause"></i></button>
+        <input type="range" min="0" max="1" step="0.1" value="0.5" class="volume-slider" id="volumeSlider">
+    </div>
+
+    <!-- 🎶 Audio dengan autoplay -->
+    <audio id="backgroundMusic" loop autoplay muted>
+        <source src="musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const audio = document.getElementById('backgroundMusic');
+        const playBtn = document.getElementById('playBtn');
+        const pauseBtn = document.getElementById('pauseBtn');
+        const volumeSlider = document.getElementById('volumeSlider');
+
+        // 🎵 Autoplay dengan trik fade-in agar tidak diblokir
+        window.addEventListener('DOMContentLoaded', async () => {
+            try {
+                // Mulai dalam keadaan muted
+                audio.volume = 0;
+                audio.muted = true;
+                await audio.play();
+
+                // Setelah musik mulai, perlahan hidupkan volume
+                setTimeout(() => {
+                    audio.muted = false;
+                    let v = 0;
+                    const fade = setInterval(() => {
+                        if (v < 0.5) {
+                            v += 0.05;
+                            audio.volume = v;
+                        } else {
+                            clearInterval(fade);
+                        }
+                    }, 200);
+                }, 1000);
+                console.log("✅ Musik berhasil autoplay dengan fade-in");
+            } catch (err) {
+                console.log("⚠️ Autoplay diblokir browser, pengguna harus klik tombol play");
+            }
+        });
+
+        // Tombol manual
+        playBtn.addEventListener('click', () => {
+            audio.muted = false;
+            audio.play();
+        });
+        pauseBtn.addEventListener('click', () => audio.pause());
+        volumeSlider.addEventListener('input', () => audio.volume = volumeSlider.value);
+    </script>
+</body>
+
+</html>
